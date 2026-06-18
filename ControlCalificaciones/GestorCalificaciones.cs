@@ -17,13 +17,11 @@ namespace ControlCalificaciones
             this.calificaciones = calificaciones;
         }
 
-        // Elemento principal: Longitud del arreglo
         public int ObtenerLongitud()
         {
             return calificaciones.Length;
         }
 
-        // Elemento principal: Suma de todos los elementos
         public double ObtenerSuma()
         {
             double suma = 0;
@@ -34,14 +32,12 @@ namespace ControlCalificaciones
             return suma;
         }
 
-        // Elemento principal: Promedio
         public double ObtenerPromedio()
         {
             if (calificaciones.Length == 0) return 0;
             return ObtenerSuma() / calificaciones.Length;
         }
 
-        // Elemento principal: Valor maximo (y el indice donde se encuentra)
         public double ObtenerMaximo(out int indice)
         {
             double max = calificaciones[0];
@@ -57,7 +53,6 @@ namespace ControlCalificaciones
             return max;
         }
 
-        // Elemento principal: Valor minimo (y el indice donde se encuentra)
         public double ObtenerMinimo(out int indice)
         {
             double min = calificaciones[0];
@@ -73,7 +68,6 @@ namespace ControlCalificaciones
             return min;
         }
 
-        // Elemento principal: Recorrido del arreglo (indice + valor)
         public string GenerarReporteRecorrido()
         {
             StringBuilder sb = new StringBuilder();
@@ -84,7 +78,6 @@ namespace ControlCalificaciones
             return sb.ToString();
         }
 
-        // Reporte completo con todos los elementos principales
         public string GenerarReporteCompleto()
         {
             int indiceMax, indiceMin;
@@ -106,4 +99,5 @@ namespace ControlCalificaciones
             return sb.ToString();
         }
     }
+
 }
